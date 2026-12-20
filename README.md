@@ -1,5 +1,5 @@
 # Hi there 👋, I'm Jesús.
-![Frontend Web Developer](https://github.com/Gsus/Gsus/blob/main/GitHub%20Header.png?raw=true)
+![Frontend Web Developer](https://github.com/Gsus/Gsus/blob/main/GitHub%20Header%201.png)
 
 - 🌱 I’m currently interested in learning more about AI implementation in the coding workflow.
 - 📫 How to reach me: Take a look at the icons down there :point_down: or [check out my website!](https://gsus.github.io/). 
